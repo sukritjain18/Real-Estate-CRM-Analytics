@@ -21,6 +21,16 @@ A resale property brokerage in Delhi NCR receives buyers through **channel partn
 - 🤝 Which CPs should the team prioritise, coach or reactivate?
 - 🛠️ What CRM changes would improve conversion and reduce forfeitures?
 
+  ---
+
+## 🛠️ Technologies & Tools
+
+- **Business Intelligence:** Microsoft Power BI
+- **Data Processing:** Power Query, DAX
+- **Data Source:** Microsoft Excel
+- **Version Control:** Git & GitHub
+
+
 ---
 
 ## 📊 Dashboard
@@ -37,17 +47,11 @@ A resale property brokerage in Delhi NCR receives buyers through **channel partn
 
 The data is a fictional sample of a CRM export, provided in `CRM Sample Data.xlsx` with three sheets:
 
-| Sheet | What it contains | Each row is |
+| Sheet | What it contains |
 |---|---|---|
-| `Visits` | Site visit records: visit date and status, buyer feedback, offers, bookings, token paid and registration | One scheduled site visit |
-| `CP_Master` | Details of each channel partner (broker): type, city, team size and experience | One channel partner |
-| `Properties` | Listed properties: locality, configuration (such as 2BHK or 3BHK) and price | One property |
-
-| File | What it contains | Each row is |
-|---|---|---|
-| `visits.csv` | Site visit records: visit date and status, buyer feedback, offers, bookings, token paid and registration | One scheduled site visit |
-| `cp_master.csv` | Details of each channel partner (broker): type, city, team size and experience | One channel partner |
-| `properties.csv` | Listed properties: locality, configuration (such as 2BHK or 3BHK) and price | One property |
+| `Visits` | Site visit records: visit date and status, buyer feedback, offers, bookings, token paid and registration |
+| `CP_Master` | Details of each channel partner (broker): type, city, team size and experience |
+| `Properties` | Listed properties: locality, configuration (such as 2BHK or 3BHK) and price |
 
 ---
 
@@ -101,6 +105,7 @@ Real-Estate-CRM-Analytics/
 
 ---
 
-## 🛠️ Tools
+## 👤 Author
 
-Power BI · DAX · Power Query · Excel
+**Sukrit Jain**  
+B Tech - Computer Science Engineering 
